@@ -38,7 +38,7 @@ When your turn ends, people can play it on the project page. For that to work:
 
 ## Running the project
 
-> First builder: replace this with the exact steps to run it on Windows and Linux. Everyone after: keep it true.
+Windows or Linux: download the project, then double-click `index.html` in the main folder. It opens in your web browser. Nothing to install or build.
 
 ## License
 

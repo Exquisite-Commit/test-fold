@@ -1,2 +1,50 @@
-<h1>Turn 1</h1>
-<p>Turn 2</p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Test Fold: Paper Wrecker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c" aria-label="Game arena"></canvas>
+
+<div id="hud" hidden>
+  <span>Time <b id="time">90</b></span>
+  <span>Score <b id="score">0</b></span>
+  <span>Broken <b id="pct">0%</b></span>
+  <span class="gap"></span>
+  <button id="mute" type="button">Sound on</button>
+  <button id="pause" type="button">Pause</button>
+</div>
+<div id="last">Last input: <b id="input">none yet</b></div>
+<div id="moves" hidden>
+  <button type="button" data-move="slam"><b>Slam</b><small>1</small></button>
+  <button type="button" data-move="charge"><b>Charge</b><small>2 hold</small></button>
+  <button type="button" data-move="spin"><b>Spin</b><small>3</small></button>
+  <button type="button" data-move="swell"><b>Swell</b><small>4</small></button>
+  <button type="button" data-move="dash"><b>Dash</b><small>Space</small></button>
+</div>
+
+<div id="start" class="screen">
+  <h1>Turn 1</h1>
+  <p class="turn2">Turn 2</p>
+  <h2>Paper Wrecker</h2>
+  <p>Roll the heavy ball. Smash all the folds you can in 90 seconds.</p>
+  <button id="play" type="button" class="big">Play</button>
+  <div class="controls"></div>
+</div>
+<div id="paused" class="screen" hidden>
+  <h2>Paused</h2>
+  <div class="row"><button id="resume" type="button" class="big">Resume</button><button id="restart" type="button" class="big">Start over</button></div>
+  <div class="controls"></div>
+</div>
+<div id="over" class="screen" hidden>
+  <h2 id="result">Time!</h2>
+  <p id="detail"></p>
+  <button id="again" type="button" class="big">Play again</button>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
